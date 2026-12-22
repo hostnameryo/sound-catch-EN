@@ -1,0 +1,6 @@
+{
+  "name": "SoundCatch US｜B1〜B2 アメリカ英語リスニング＆返答ラボ",
+  "description": "内容語（ピンク）・リダクション（青）・リンキング（緑）の色分けで、B1〜B2レベルのアメリカ英語の音声変化と自然な返答を身につけるインタラクティブ学習アプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
